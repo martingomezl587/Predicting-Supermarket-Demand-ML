@@ -1,0 +1,38 @@
+feature,role,description
+unique_id,id,series id = item_store
+ds,id,date
+item_nbr,static,item number
+store_nbr,static,store number
+y,target,"units sold (zeros filled, returns clipped to 0)"
+y_log1p,target,log(1 + y)
+onpromotion,known_future,item on promotion (0 when unknown)
+promo_start,known_future,first day of a promotion run
+promo_run_day,known_future,day number within the current promotion run
+days_since_promo,known_future,days since the last promotion day (cap 365)
+dow,known_future,day of week (0 = Monday)
+dom,known_future,day of month
+month,known_future,month
+weekofyear,known_future,ISO week
+year,known_future,year
+is_weekend,known_future,Saturday or Sunday
+is_payday,known_future,15th or last day of month
+hol_national,known_future,national holiday / bridge / additional day
+hol_regional,known_future,regional holiday for the store's state
+hol_local,known_future,local holiday for the store's city
+is_workday,known_future,weekend day turned into a working day
+is_event,known_future,"national event (Mother's Day, Black Friday, World Cup...)"
+oil_price,past_only,"WTI oil price, forward-filled"
+transactions,past_only,store transactions that day
+family,static,product family
+item_class,static,product class
+perishable,static,1 = perishable item
+city,static,store city
+state,static,store state
+store_type,static,store type A–E
+cluster,static,store cluster
+quake_period,flag,"Apr–May 2016 earthquake; not foreseeable, use for exclusion/robustness"
+store_closed,flag,store had no sales at all that day
+sale_recorded,flag,a row existed in train.csv (0 = filled zero)
+promo_known,flag,promotion status observed (0 = assumed no promotion)
+promo_phase,segment,regular / promo day 1–3 / promo day 4+ / post-promo 1–7
+eval_weight,evaluation,"1.25 perishable, 1.0 otherwise (competition metric weight)"

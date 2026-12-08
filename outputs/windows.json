@@ -1,0 +1,55 @@
+{
+  "seed": 42,
+  "horizon": 16,
+  "n_series": 2000,
+  "n_backtest": 4,
+  "last_date": "2017-08-15",
+  "sample_cutoff": "2017-05-11",
+  "min_history": 28,
+  "short_history": 180,
+  "recent_sale": 28,
+  "windows": [
+    {
+      "window": "W1",
+      "role": "backtest",
+      "cutoff": "2017-05-11",
+      "start": "2017-05-12",
+      "end": "2017-05-27"
+    },
+    {
+      "window": "W2",
+      "role": "backtest",
+      "cutoff": "2017-05-27",
+      "start": "2017-05-28",
+      "end": "2017-06-12"
+    },
+    {
+      "window": "W3",
+      "role": "backtest",
+      "cutoff": "2017-06-12",
+      "start": "2017-06-13",
+      "end": "2017-06-28"
+    },
+    {
+      "window": "W4",
+      "role": "backtest",
+      "cutoff": "2017-06-28",
+      "start": "2017-06-29",
+      "end": "2017-07-14"
+    },
+    {
+      "window": "W5",
+      "role": "calibration",
+      "cutoff": "2017-07-14",
+      "start": "2017-07-15",
+      "end": "2017-07-30"
+    },
+    {
+      "window": "W6",
+      "role": "test",
+      "cutoff": "2017-07-30",
+      "start": "2017-07-31",
+      "end": "2017-08-15"
+    }
+  ]
+}
