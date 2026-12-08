@@ -1,0 +1,166 @@
+{
+  "run_id": "cb373a57dd48",
+  "seed": 42,
+  "features": [
+    "unique_id",
+    "onpromotion",
+    "promo_start",
+    "promo_run_day",
+    "days_since_promo",
+    "dow",
+    "dom",
+    "month",
+    "weekofyear",
+    "year",
+    "is_weekend",
+    "is_payday",
+    "hol_national",
+    "hol_regional",
+    "hol_local",
+    "is_workday",
+    "is_event",
+    "item_nbr",
+    "store_nbr",
+    "family",
+    "item_class",
+    "perishable",
+    "city",
+    "state",
+    "store_type",
+    "cluster",
+    "history_days",
+    "sales_at_origin_lag1",
+    "sales_at_origin_lag7",
+    "sales_at_origin_lag14",
+    "sales_at_origin_lag28",
+    "mean7",
+    "std7",
+    "zero_share7",
+    "mean14",
+    "std14",
+    "zero_share14",
+    "mean28",
+    "std28",
+    "zero_share28",
+    "mean56",
+    "std56",
+    "zero_share56",
+    "mean84",
+    "std84",
+    "zero_share84",
+    "days_since_sale",
+    "recent_trend",
+    "same_weekday_mean",
+    "horizon",
+    "origin_month",
+    "origin_dow"
+  ],
+  "categorical": [
+    "unique_id",
+    "item_nbr",
+    "store_nbr",
+    "family",
+    "item_class",
+    "city",
+    "state",
+    "store_type",
+    "cluster"
+  ],
+  "training_stride_days": 28,
+  "training_spans": [
+    182,
+    364
+  ],
+  "training_origins": [
+    "2016-05-12",
+    "2016-06-09",
+    "2016-07-07",
+    "2016-08-04",
+    "2016-09-01",
+    "2016-09-29",
+    "2016-10-27",
+    "2016-11-24",
+    "2016-12-22",
+    "2017-01-19",
+    "2017-02-16",
+    "2017-03-16",
+    "2017-04-13",
+    "2017-05-11",
+    "2017-06-08",
+    "2017-07-06"
+  ],
+  "summary_days": 84,
+  "lightgbm_grid": [
+    {
+      "name": "days182_leaves15",
+      "span": 182,
+      "num_leaves": 15,
+      "n_estimators": 180
+    },
+    {
+      "name": "days182_leaves31",
+      "span": 182,
+      "num_leaves": 31,
+      "n_estimators": 350
+    },
+    {
+      "name": "days364_leaves15",
+      "span": 364,
+      "num_leaves": 15,
+      "n_estimators": 180
+    },
+    {
+      "name": "days364_leaves31",
+      "span": 364,
+      "num_leaves": 31,
+      "n_estimators": 350
+    }
+  ],
+  "lightgbm": {
+    "name": "days364_leaves31",
+    "span": 364,
+    "num_leaves": 31,
+    "n_estimators": 350
+  },
+  "hybrid_base": "timesfm3__with_promo.parquet",
+  "hybrid_grid": [
+    {
+      "name": "small",
+      "num_leaves": 7,
+      "n_estimators": 100
+    },
+    {
+      "name": "medium",
+      "num_leaves": 15,
+      "n_estimators": 200
+    }
+  ],
+  "hybrid": {
+    "name": "medium",
+    "num_leaves": 15,
+    "n_estimators": 200
+  },
+  "hybrid_strength": 0.0,
+  "hybrid_target": "y - fm_base (units)",
+  "hybrid_training_weight": "eval_weight / (1 + fm_base)^2, normalized to mean 1",
+  "selection_metric": "mean perishable-weighted RMSLE over W1-W4",
+  "hybrid_validation": "leave one complete practice window out; not chronological",
+  "fingerprint": {
+    "pipeline": "03-direct-origin-v1",
+    "code": "3b10adceece6c84fe4170456d513181e350ff7c53cd9f2f549149d35a88c28d4",
+    "inputs": {
+      "project_utils.py": "077ac029def15ff44edb098fb84ba483e9b5693c002b205416867016ca961616",
+      "timesfm3__with_promo.parquet": "042edf0f7de89eb9552c4f344355d8cf1bc33f6cc80113e5b683f2ba62ccc53f",
+      "panel.parquet": "a222db1961e6af05ae99f0ed2bda0868acd84d55cc50eaddc00ec8c567f372c3",
+      "series_meta.parquet": "b67fafe1e57bebdda0beca78ceec037ae00edca36ca674017fe89bd935c51e00",
+      "feature_dictionary.csv": "251c88a830f95c8135260250baeebe0754217ea54fc2c522900f00521fc90a14",
+      "windows.json": "cec19dbaee86d63444984c3193ae4a7a779a21f850ff3ee03781c3571892dac1"
+    },
+    "packages": {
+      "lightgbm": "4.7.0",
+      "numpy": "2.3.5",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.2"
+    }
+  }
+}

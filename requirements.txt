@@ -1,0 +1,24 @@
+# Pinned package versions for reproducibility (proposal §7: "pin package versions").
+# Install:  pip install -r requirements.txt
+# Requires Python >= 3.11 (developed with 3.13, Anaconda). Kaggle images ship their own Python; on Kaggle install only what is missing.
+# RULE: when you add a library to any notebook, add it here with the exact version you used (pip show <package>).
+
+# --- Notebook 1: data preparation (verified 2026-11-26) ---
+numpy==2.3.5
+pandas==2.3.3
+pyarrow==21.0.0
+matplotlib==3.10.6
+py7zr==1.1.4
+
+# --- Notebook 3: LightGBM ---
+lightgbm==4.7.0
+scikit-learn==1.7.2
+
+# --- Notebook 2: statistical models (pin when first installed) ---
+statsforecast==2.1.1
+
+# --- Notebook 4: foundation models, Colab T4 GPU (verified 2026-11-28) ---
+# Install on the GPU machine: pip install "timesfm[torch]==3.0.2" "chronos-forecasting==2.3.2"
+# Colab's preinstalled versions were used for the rest: torch 2.14.1+cu130, numpy 2.4.6, pandas 2.2.3.
+timesfm==3.0.2
+chronos-forecasting==2.3.2
