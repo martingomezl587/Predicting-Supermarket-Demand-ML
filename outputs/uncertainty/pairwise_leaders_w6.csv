@@ -1,0 +1,7 @@
+,TimesFM-3 + promo (corrected),LightGBM,TimesFM-3 + promo,TimesFM-2.5 (corrected),TimesFM-3 no promo (corrected),ADL
+TimesFM-3 + promo (corrected),,0.8015,1.0,0.9985,1.0,1.0
+LightGBM,0.1985,,0.929,0.9785,0.996,1.0
+TimesFM-3 + promo,0.0,0.071,,0.7705,0.9535,0.9975
+TimesFM-2.5 (corrected),0.0015,0.0215,0.2295,,0.7015,0.97
+TimesFM-3 no promo (corrected),0.0,0.004,0.0465,0.2985,,0.9535
+ADL,0.0,0.0,0.0025,0.03,0.0465,
