@@ -1,0 +1,41 @@
+model,model_id,confidence,base_interval_type,raw_coverage_w6,segment,rows,series,empirical_coverage,mean_interval_width,design_coverage
+Seasonal naive,seasonal_naive__default,0.8,point_center,,Overall,32000,2000,0.8133125,7.351466343833832,0.8348197732868272
+Seasonal naive,seasonal_naive__default,0.95,point_center,,Overall,32000,2000,0.95190625,17.902816812737612,0.9622668942959125
+Moving average,moving_avg__default,0.8,point_center,,Overall,32000,2000,0.81846875,7.006142371646129,0.8370980068920794
+Moving average,moving_avg__default,0.95,point_center,,Overall,32000,2000,0.95271875,15.985528769842348,0.9601336358852087
+AR (log),ar__log_input,0.8,point_center,,Overall,32000,2000,0.809,6.2104336104855795,0.827481838681639
+AR (log),ar__log_input,0.95,point_center,,Overall,32000,2000,0.95575,15.474255721391822,0.9649806073932753
+ETS (log),ets__log_input,0.8,point_center,,Overall,32000,2000,0.80209375,6.045478714092238,0.8215787921719211
+ETS (log),ets__log_input,0.95,point_center,,Overall,32000,2000,0.95146875,15.06166748584674,0.9608328429557842
+ARIMA (capped),arima__log_input_capped,0.8,point_center,,Overall,32000,2000,0.80634375,6.188275869870427,0.8229038261859024
+ARIMA (capped),arima__log_input_capped,0.95,point_center,,Overall,32000,2000,0.95375,15.365891005659345,0.9626499229593078
+ADL,adl__default,0.8,point_center,,Overall,32000,2000,0.8041875,6.026938763902436,0.8258616954749499
+ADL,adl__default,0.95,point_center,,Overall,32000,2000,0.95346875,14.881012392649824,0.9640162579617009
+Croston SBA,croston__sba,0.8,point_center,,Overall,32000,2000,0.80715625,7.306693381817778,0.8377943346527155
+Croston SBA,croston__sba,0.95,point_center,,Overall,32000,2000,0.95221875,16.776867312701185,0.9626299692359075
+TSB,tsb__default,0.8,point_center,,Overall,32000,2000,0.80203125,6.826351034645306,0.8246850785073299
+TSB,tsb__default,0.95,point_center,,Overall,32000,2000,0.95153125,16.03904165625976,0.9612091255019216
+LightGBM,lightgbm__default,0.8,point_center,,Overall,32000,2000,0.8014375,5.9075496524769955,0.816969075885098
+LightGBM,lightgbm__default,0.95,point_center,,Overall,32000,2000,0.9526875,14.415340666978485,0.9616579481309698
+Hybrid,hybrid__default,0.8,point_center,,Overall,32000,2000,0.8028125,5.748275436476193,0.8227049276870168
+Hybrid,hybrid__default,0.95,point_center,,Overall,32000,2000,0.9519375,13.98883188040959,0.9626700237247137
+TimesFM-3 + promo,timesfm3__with_promo,0.8,native_quantiles,0.83146875,Overall,32000,2000,0.83146875,9.540433326379599,0.8359732640963646
+TimesFM-3 + promo,timesfm3__with_promo,0.95,expanded_80pct_quantiles,0.83146875,Overall,32000,2000,0.95078125,11.792118500738782,0.9561468126906421
+TimesFM-3 no promo,timesfm3__no_promo,0.8,native_quantiles,0.833125,Overall,32000,2000,0.833125,9.993611634883287,0.8379439729836503
+TimesFM-3 no promo,timesfm3__no_promo,0.95,expanded_80pct_quantiles,0.833125,Overall,32000,2000,0.94965625,12.226947254515734,0.9569779642659588
+TimesFM-3 + promo (corrected),timesfm3__with_promo_postproc,0.8,native_quantiles,0.6300625,Overall,32000,2000,0.7970625,9.272673359612584,0.7836247770278609
+TimesFM-3 + promo (corrected),timesfm3__with_promo_postproc,0.95,expanded_80pct_quantiles,0.6300625,Overall,32000,2000,0.94984375,11.62938102887636,0.9528590119761754
+TimesFM-3 no promo (corrected),timesfm3__no_promo_postproc,0.8,native_quantiles,0.68821875,Overall,32000,2000,0.8513125,9.747256781923024,0.8527098686272735
+TimesFM-3 no promo (corrected),timesfm3__no_promo_postproc,0.95,expanded_80pct_quantiles,0.68821875,Overall,32000,2000,0.94925,12.026412579497507,0.9515282631945436
+Chronos-2 + promo,chronos2__with_promo,0.8,native_quantiles,0.7249375,Overall,32000,2000,0.8049375,11.558543505216134,0.800795153143604
+Chronos-2 + promo,chronos2__with_promo,0.95,native_quantiles,0.9723125,Overall,32000,2000,0.9723125,27.178270955127985,0.9671783881920332
+Chronos-2 no promo,chronos2__no_promo,0.8,native_quantiles,0.729,Overall,32000,2000,0.8045,11.874336790697809,0.802149539921052
+Chronos-2 no promo,chronos2__no_promo,0.95,native_quantiles,0.971,Overall,32000,2000,0.971,27.60168015439759,0.9635761549372479
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.8,native_quantiles,0.604625,Overall,32000,2000,0.80696875,11.81612558408631,0.7885074186240767
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.95,native_quantiles,0.72475,Overall,32000,2000,0.97815625,27.31702246868052,0.9721363527061957
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.8,native_quantiles,0.60978125,Overall,32000,2000,0.81140625,12.070133495763145,0.7931984347506024
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.95,native_quantiles,0.73025,Overall,32000,2000,0.97765625,27.63771217766726,0.9703112192408408
+TimesFM-2.5,timesfm25__default,0.8,native_quantiles,0.82540625,Overall,32000,2000,0.82540625,9.42671396338616,0.8243490961595183
+TimesFM-2.5,timesfm25__default,0.95,expanded_80pct_quantiles,0.82540625,Overall,32000,2000,0.9528125,12.053942320166906,0.9592056635219357
+TimesFM-2.5 (corrected),timesfm25__postproc,0.8,native_quantiles,0.689,Overall,32000,2000,0.84228125,9.165346261958307,0.837915916190585
+TimesFM-2.5 (corrected),timesfm25__postproc,0.95,expanded_80pct_quantiles,0.689,Overall,32000,2000,0.95259375,11.82743046852023,0.9564989306031023

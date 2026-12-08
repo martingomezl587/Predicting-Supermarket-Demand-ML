@@ -1,0 +1,59 @@
+model,model_id,quantile,pinball_loss,common_5_quantiles
+TimesFM-3 + promo,timesfm3__with_promo,0.1,0.506108219096571,True
+TimesFM-3 + promo,timesfm3__with_promo,0.25,1.0353251713252138,True
+TimesFM-3 + promo,timesfm3__with_promo,0.5,1.5266018918613409,True
+TimesFM-3 + promo,timesfm3__with_promo,0.75,1.4620779782692226,True
+TimesFM-3 + promo,timesfm3__with_promo,0.9,1.0146914555744877,True
+TimesFM-3 no promo,timesfm3__no_promo,0.1,0.5106613505814284,True
+TimesFM-3 no promo,timesfm3__no_promo,0.25,1.056397124799878,True
+TimesFM-3 no promo,timesfm3__no_promo,0.5,1.581379623670342,True
+TimesFM-3 no promo,timesfm3__no_promo,0.75,1.537411533032675,True
+TimesFM-3 no promo,timesfm3__no_promo,0.9,1.08349893491167,True
+TimesFM-3 + promo (corrected),timesfm3__with_promo_postproc,0.1,0.5215906910426292,True
+TimesFM-3 + promo (corrected),timesfm3__with_promo_postproc,0.25,1.0455013118912915,True
+TimesFM-3 + promo (corrected),timesfm3__with_promo_postproc,0.5,1.5262689809857857,True
+TimesFM-3 + promo (corrected),timesfm3__with_promo_postproc,0.75,1.4542311416584268,True
+TimesFM-3 + promo (corrected),timesfm3__with_promo_postproc,0.9,1.0013459434513856,True
+TimesFM-3 no promo (corrected),timesfm3__no_promo_postproc,0.1,0.5166800668840401,True
+TimesFM-3 no promo (corrected),timesfm3__no_promo_postproc,0.25,1.0526397596883192,True
+TimesFM-3 no promo (corrected),timesfm3__no_promo_postproc,0.5,1.5513884613068836,True
+TimesFM-3 no promo (corrected),timesfm3__no_promo_postproc,0.75,1.4894269161093514,True
+TimesFM-3 no promo (corrected),timesfm3__no_promo_postproc,0.9,1.0416964557440538,True
+Chronos-2 + promo,chronos2__with_promo,0.025,0.1487009568735911,False
+Chronos-2 + promo,chronos2__with_promo,0.1,0.5293925206924484,True
+Chronos-2 + promo,chronos2__with_promo,0.25,1.1137947243774324,True
+Chronos-2 + promo,chronos2__with_promo,0.5,1.6695201364530294,True
+Chronos-2 + promo,chronos2__with_promo,0.75,1.6388946076885331,True
+Chronos-2 + promo,chronos2__with_promo,0.9,1.1963877701307064,True
+Chronos-2 + promo,chronos2__with_promo,0.975,0.7162614567523219,False
+Chronos-2 no promo,chronos2__no_promo,0.025,0.14933192632077807,False
+Chronos-2 no promo,chronos2__no_promo,0.1,0.5341561518373463,True
+Chronos-2 no promo,chronos2__no_promo,0.25,1.1291593778059033,True
+Chronos-2 no promo,chronos2__no_promo,0.5,1.7234978302215531,True
+Chronos-2 no promo,chronos2__no_promo,0.75,1.7028373076777243,True
+Chronos-2 no promo,chronos2__no_promo,0.9,1.2519525853981364,True
+Chronos-2 no promo,chronos2__no_promo,0.975,0.7327618882759883,False
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.025,0.17865931258597703,False
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.1,0.5540592836522021,True
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.25,1.1281793871638466,True
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.5,1.6679195615449611,True
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.75,1.6316954607255294,True
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.9,1.19235462383276,True
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,0.975,0.6964546910157479,False
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.025,0.17633640488042218,False
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.1,0.550935596262766,True
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.25,1.12375144821826,True
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.5,1.6925709866175993,True
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.75,1.6695214775910139,True
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.9,1.2250926866761944,True
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,0.975,0.690996448017963,False
+TimesFM-2.5,timesfm25__default,0.1,0.5168476295291127,True
+TimesFM-2.5,timesfm25__default,0.25,1.0641095453475027,True
+TimesFM-2.5,timesfm25__default,0.5,1.5656872093346847,True
+TimesFM-2.5,timesfm25__default,0.75,1.5314735494405922,True
+TimesFM-2.5,timesfm25__default,0.9,1.0888692441767203,True
+TimesFM-2.5 (corrected),timesfm25__postproc,0.1,0.517716332801853,True
+TimesFM-2.5 (corrected),timesfm25__postproc,0.25,1.056823961216198,True
+TimesFM-2.5 (corrected),timesfm25__postproc,0.5,1.5411695164298465,True
+TimesFM-2.5 (corrected),timesfm25__postproc,0.75,1.4810457235049292,True
+TimesFM-2.5 (corrected),timesfm25__postproc,0.9,1.033247325853286,True

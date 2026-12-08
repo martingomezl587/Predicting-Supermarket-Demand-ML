@@ -1,0 +1,21 @@
+model,model_id,W5_rows,W6_rows,quantiles
+Seasonal naive,seasonal_naive__default,32000,32000,none
+Moving average,moving_avg__default,32000,32000,none
+AR (log),ar__log_input,32000,32000,none
+ETS (log),ets__log_input,32000,32000,none
+ARIMA (capped),arima__log_input_capped,32000,32000,none
+ADL,adl__default,32000,32000,none
+Croston SBA,croston__sba,32000,32000,none
+TSB,tsb__default,32000,32000,none
+LightGBM,lightgbm__default,32000,32000,none
+Hybrid,hybrid__default,32000,32000,none
+TimesFM-3 + promo,timesfm3__with_promo,32000,32000,"q_0.1, q_0.25, q_0.5, q_0.75, q_0.9"
+TimesFM-3 no promo,timesfm3__no_promo,32000,32000,"q_0.1, q_0.25, q_0.5, q_0.75, q_0.9"
+TimesFM-3 + promo (corrected),timesfm3__with_promo_postproc,32000,32000,"q_0.1, q_0.25, q_0.5, q_0.75, q_0.9"
+TimesFM-3 no promo (corrected),timesfm3__no_promo_postproc,32000,32000,"q_0.1, q_0.25, q_0.5, q_0.75, q_0.9"
+Chronos-2 + promo,chronos2__with_promo,32000,32000,"q_0.025, q_0.1, q_0.25, q_0.5, q_0.75, q_0.9, q_0.975"
+Chronos-2 no promo,chronos2__no_promo,32000,32000,"q_0.025, q_0.1, q_0.25, q_0.5, q_0.75, q_0.9, q_0.975"
+Chronos-2 + promo (corrected),chronos2__with_promo_postproc,32000,32000,"q_0.025, q_0.1, q_0.25, q_0.5, q_0.75, q_0.9, q_0.975"
+Chronos-2 no promo (corrected),chronos2__no_promo_postproc,32000,32000,"q_0.025, q_0.1, q_0.25, q_0.5, q_0.75, q_0.9, q_0.975"
+TimesFM-2.5,timesfm25__default,32000,32000,"q_0.1, q_0.25, q_0.5, q_0.75, q_0.9"
+TimesFM-2.5 (corrected),timesfm25__postproc,32000,32000,"q_0.1, q_0.25, q_0.5, q_0.75, q_0.9"
